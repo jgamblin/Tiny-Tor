@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 LABEL org.opencontainers.image.source="https://github.com/jgamblin/Tiny-Tor"
 LABEL org.opencontainers.image.description="Lightweight Tor SOCKS5 proxy on Alpine Linux"
